@@ -343,6 +343,7 @@ def api_keys_required(
                     'ORCAROUTER_API_KEY': "https://www.orcarouter.ai/",
                     'QUERIT_API_KEY': "https://www.querit.ai/en/dashboard/home",
                     'PERPLEXITY_API_KEY': "https://www.perplexity.ai/account/api",
+                    'SOCIALTAP_API_KEY': "https://socialtap.dev/signup/?ref=oss-camel",
                     'TELEGRAM_TOKEN': 'https://t.me/BotFather',
                     'SLACK_TOKEN': "https://api.slack.com/apps",
                     'SLACK_SCOPES': "https://api.slack.com/apps",

@@ -142,6 +142,7 @@ CAMEL provides a variety of built-in toolkits that you can use right away. Here'
 | SearchToolkit          | A toolkit for performing web searches using various search engines like Google, DuckDuckGo, Wikipedia, Bing, BaiDu and Wolfram Alpha.                                         |
 | SemanticScholarToolkit | A toolkit for interacting with the Semantic Scholar API to fetch paper and author data from academic publications.                                                            |
 | SlackToolkit           | A toolkit for Slack operations including creating channels, joining channels, and managing channel membership.                                                                |
+| SocialTapToolkit       | A toolkit for reading public social media data with the SocialTap API, including profiles, posts, comments, transcripts and post search.                                      |
 | StripeToolkit          | A toolkit for processing payments and managing financial transactions via Stripe.                                                                                             |
 | SymPyToolkit           | A toolkit for performing symbolic computations using SymPy, including algebraic manipulation, calculus, and linear algebra.                                                   |
 | TerminalToolkit        | A toolkit for terminal operations such as searching for files by name or content, executing shell commands, and managing terminal sessions across multiple operating systems. |
